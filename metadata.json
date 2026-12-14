@@ -1,0 +1,6 @@
+{
+  "name": "Kanso Studio",
+  "description": "Digital product architecture, design systems, and web engineering consultancy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
